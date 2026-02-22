@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ترنم قرآن - بازی</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            teal: '#0f766e',
+                            dark: '#022c22',
+                            gold: '#fbbf24',
+                            goldHover: '#f59e0b',
+                            surface: '#064e3b'
+                        }
+                    },
+                    fontFamily: { sans: ['Vazirmatn', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-brand-dark text-white font-sans overflow-x-hidden min-h-screen relative selection:bg-brand-teal selection:text-white islamic-bg">
+    <div id="app" class="relative z-10 container mx-auto px-4 py-8 min-h-screen flex flex-col items-center justify-center"></div>
+    <div id="toast-container" class="fixed bottom-5 left-5 z-50 flex flex-col gap-2"></div>
+    <script src="./script.js"></script>
+</body>
+</html>
